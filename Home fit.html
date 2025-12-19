@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <style>
+        
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+        body{
+            font-family:Open Sans;
+        }
+        .container1{
+             width:100%;
+            height:270px;
+            background-color: lightgrey;
+            display: flex;
+            flex-direction: row;
+
+        }
+        nav{
+            border:none;
+            width:100%;
+            height:250px;
+             background-color: lightgrey;
+            margin-top: 10px;
+            margin-left: 50px;
+            gap:30px;
+            display:flex;
+            flex-direction: row;
+            text-align: center;
+            position:relative;
+       
+     }
+        a{
+            margin-right:10px;
+            margin-top:25px;
+            padding:5px;
+            font-weight: bolder;
+            text-decoration: none;
+  font-weight:400;
+  color:black;
+            font-size: xx-large;
+           
+            
+           
+        }
+        nav a {
+           
+ 
+  text-align: center;
+  justify-content: center;
+  margin-top:20px;
+  padding: 14px 16px;
+  text-decoration: none;
+  
+  
+}
+a:focus{
+    color:red;
+}
+.searchbar{
+    width:500px;
+    height:105px;
+    background-color: white;
+    color:black;
+    font-size: xx-large;
+    font-weight: bold;
+    border:1px solid black;
+    border-radius: 15px;
+    background-image:url("search\ 100.png") ;
+    background-repeat: no-repeat;
+    background-position-x: right;
+    bottom: 0px;
+    margin-top: 150px;
+    position: absolute;
+    right:20px;
+    
+}
+.image1{
+    border-radius: 35%;
+    margin-top: 20px;
+}
+.box3{
+    width:300px;
+    height:270px;
+    display:flex;
+    flex-direction: row;
+    gap:50px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 130px;
+}
+
+
+
+
+.container2{
+    margin-top:0px;
+    margin-bottom: 50px;
+    width:100vw;
+    height:800px;
+    background-image: url("image4.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+.button1{
+            width:300px;
+            height:60px;
+            background-color:red;
+            color:white;
+            border-radius: 10px;
+            font-size: xx-large;
+            margin-right:40px;
+
+        }
+        .button2{
+            width:300px;
+            height:60px;
+            border:1px solid white;
+            background-color:white;
+            color:black;
+            border-radius: 5px;
+            font-size: xx-large;
+            margin-right:10px;
+            box-sizing: content-box;
+
+        }
+
+.container3{
+    margin-top:50px;
+
+    width:100vw;
+    height:650px;
+    display:flex;
+    flex-direction: row;
+    margin-left: 200px;
+    gap:80px;
+}
+.card1{
+    margin-top: 50px;
+    width:300px;
+    height:450px;
+    border:none;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px 5px grey;
+}
+.image1{
+    border-radius: 85px;
+    margin-left:10px;
+
+}
+
+
+.container4{
+    width:100vw;
+    height:500px;
+    display:flex;
+    flex-direction: row;
+    border:1px solid grey;
+    word-spacing: 5px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    
+}
+
+
+.button5{
+            width:300px;
+            height:60px;
+            background-color:black;
+            color:white;
+            border-radius: 10px;
+            font-size: xx-large;
+            margin-left:50px;
+
+        }
+
+        .container5{
+            margin-left:30px;
+    width:100vw;
+    height:800px;
+    display:flex;
+    flex-direction: row;
+    border:none;
+    word-spacing: 5px;
+    margin-top: 10px;
+    gap:40px;
+    
+}
+.card3{
+    
+    width:450px;
+    height:800px;
+    border:none;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px 5px grey;
+    position: relative;
+    text-align: justify;
+}
+.card31{
+    position: absolute;
+    top: 5px;;
+    right:5px;
+}
+
+
+
+
+.container{
+            width:100vw;
+            height:600px;
+            border:none;
+            display:grid;
+            grid-template-columns: repeat(3,1fr);
+            align-items: center;
+            justify-content: center;
+        }
+        .card{
+            width:400px;
+            height:550px;
+            border:none;
+            box-shadow: 5px 5px 5px 5px grey;
+            text-align: center;
+            margin-left: 100px;;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        li{
+            text-align: justify;
+            font-size: larger;
+        }
+        .box12{
+            display:flex;
+            flex-direction: row;
+        }
+        .button12{
+            width:230px;
+            height:50px;
+            background-color: black;
+            color:white;
+            border-radius: 5px;
+            font-size: large;
+
+        }
+        .button22{
+            width:230px;
+            height:40px;
+            background-color:red;
+            color:white;
+            border-radius: 10px;
+            font-size: large;
+            margin-right:40px;
+
+        }
+        .button32{
+            width:200px;
+            height:40px;
+            background-color:white;
+            color:black;
+            border-radius: 5px;
+            font-size: large;
+            margin-right:10px;
+
+        }
+        .button42{
+            width:200px;
+            height:40px;
+            background-color:rgb(58, 58, 241);
+            color:white;
+            border-radius: 5px;
+            font-size: large;
+            margin-right:10px;
+
+        }
+
+        .button52{
+            width:200px;
+            height:40px;
+            background-color:red;
+            color:white;
+            border-radius: 5px;
+            font-size: large;
+            margin-right:10px;
+
+        }
+
+
+
+        .container61{
+            margin-left:30px;
+    width:100vw;
+    height:850px;
+    display:flex;
+    flex-direction: row;
+    border-top:none;
+    word-spacing: 5px;
+    margin-top: 10px;
+    gap:40px;
+    
+}
+.card61{
+    
+    width:450px;
+    height:800px;
+    border-top:1px solid grey;
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+    color:red;
+    text-align: center
+}
+
+
+.container71{
+            margin-left:30px;
+    width:75vw;
+    height:920px;
+    display:flex;
+    flex-direction: column;
+    border:1px solid lightgrey;
+    word-spacing: 5px;
+    box-shadow: 5px 5px 5px 5px lightgrey;
+    margin-left:200px;
+    gap:40px;
+    
+}
+.card71{
+    width:75vw;
+    height:200px;
+    border:1px solid lightgrey;
+    border-radius: 10px;
+    position:relative;
+}
+.image71{
+    position:absolute;
+    top:0px;
+    right:10px;
+
+}
+
+
+footer{
+    margin-top: 60px;
+    width:100vw;
+    height:600px;
+    border-top:1px solid grey;
+    display:flex;
+    flex-direction: column;
+}
+.box81{
+    width:100vw;
+    height:300px;
+    display:flex;
+    flex-direction: row;
+    gap:50px;
+    border: none;
+}
+.card81{
+    width:350px;
+}
+ul{
+    padding-left:0;
+    font-size: larger;
+    font-weight: 600;
+}
+
+
+.box82{
+    width:100vw;
+    height:150px;
+    display:flex;
+    flex-direction: row;
+    padding-left: 600px;
+    border: none;
+}
+
+
+.fa-facebook {
+  background: black;
+  color: white;
+  font-size: 2.5rem;
+  border-radius: 50%;
+  padding-right:10px;
+}
+
+.fa-twitter {
+  background: black;
+  color: white;
+  font-size: 2.5rem;
+  border-radius: 50%;
+}
+
+.fa-google {
+  background: black;
+  color: white;
+  font-size: 2.5rem;
+  border-radius: 50%;
+}
+
+
+
+.fa-youtube {
+  background: black;
+  color: white;
+  font-size: 2.5rem;
+  border-radius: 50%;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container1">
+        <div class="box1">
+        <img class="image1" src="fit logo.png" width="250" height="200" alt="logo">
+        </div>
+        <div class="box2">
+             
+    <nav>
+       
+        <a href="http://127.0.0.1:5500/fitness/Home%20fit.html">Home</a>
+        <a href="http://127.0.0.1:5500/fitness/programs%20fit.html">Programs</a>
+         <a href="http://127.0.0.1:5500/fitness/tracking%20fit.html.html">Tracking</a>
+         
+           <a href="http://127.0.0.1:5500/fitness/subscription%20fit.html">Subscriptions</a>
+           <a href="http://127.0.0.1:5500/fitness/blogs%20fit.html">Blog</a>
+           <a href="http://127.0.0.1:5500/fitness/contact%20fit.html">Contact Us</a>
+
+            <input style="color:black;" class="searchbar"  style="text-align: left;" type="text" placeholder="Search programs">
+    </nav>
+        </div>
+        <div class="box3">
+            <img src="boy.jfif" width="80" height="80" alt="boy" style="border-radius: 50%;">
+            
+
+            <img src="heart.png" width="70" height="70" alt="favourite">
+             <img src="noti.png" width="70" height="70" alt="favourite">
+
+
+
+        </div>
+    </div>
+
+
+
+    <div class="container2">
+        <h1 style="font-size: 6rem; color:white; text-shadow: 5px black; text-align: center;">Transform Your Body</h1>
+        <h2 style="font-size: 3rem; color:white; text-shadow: 5px black; text-align: center;">Lead Your Life</h2>
+        <div class="box4">
+            <button class="button1">Start Journey</button>
+            <button class="button2">Enquiry<img src="arrow.png" width="60" style="padding-top:0px;"></button>
+         </div>
+
+        <p style="text-align: center;color:white;padding-top:250px; font-size: 1.5rem;">A personalized fitness journey designed to help you build strength burn fat and boost confidence<br>
+        with expert trainers proven programs and real results.</p>
+
+    </div>
+
+
+    <h1 style="text-align: center;">Why Choose Us</h1>
+    <div class="container3">
+        <div class="card1">
+            <img class="image1" src="trainer.webp" width="280" height="350" alt="trainer">
+            <h3 style="text-align: center;">Expert Trainers</h3>
+
+        </div>
+
+
+        <div class="card1">
+            <img class="image1" src="running.avif" width="280" height="350" alt="trainer">
+            <h3 style="text-align: center;">Flexible Options</h3>
+
+        </div>
+
+        <div class="card1">
+            <img class="image1" src="shoe.avif" width="280" height="350" alt="trainer">
+            <h3 style="text-align: center;">Cutting-Edge Tracking</h3>
+
+        </div>
+
+        <div class="card1">
+            <img class="image1" src="hands.jpg" width="280" height="350" alt="trainer">
+            <h3 style="text-align: center;">Community Support</h3>
+
+        </div>
+    </div>
+
+
+    <div class="container4">
+        <div class="card2">
+           <img src="aboutus image.webp" width="800" height="500" alt="trainer">
+
+        </div>
+        <div class="card2">
+            <h2 style="text-align: center; font-size: xx-large;">About Us</h2>
+            <p style="font-size: xx-large; padding: 30px;">We're pasionate about helping you become the strongest<br>
+            version of yourself with certified trainers science-backed<br>
+        programs and a community that motivates you every step of<br>
+    the way we make fitness simple accessible and effective-for<br>
+everyone.</p>
+
+        </div>
+    </div>
+
+<h1 style="text-align: center;">Popular Programs</h1>
+    <div class="container5">
+                    
+
+        <div class="card3">
+            <h2 style="text-align: center;">Yoga for Beginners</h2>
+            <h3 style="text-align: center;">6 weeks</h3>
+            <img style="margin-left:50px; border-radius: 10px;" src="yoga.jpg" width="300" height="400"  alt="yoga">
+            <h2 style="padding-left:50px;">Improve Flexibility</h2>
+            <h2 style="color:orangered; padding-left:50px;">Trainer:Thompson</h2>
+            
+            <h2 style="color:orangered; padding-left:50px;">Rupees:2500/Month</h2>
+            <button class="button5">Start Now</button>
+
+
+
+
+            <div class="card31">
+                <img src="heart white.jpg" width="50" height="50" alt="heart">
+            </div>
+            
+        </div>
+
+
+
+        <div class="card3">
+            <h2 style="text-align: center;">HIIT & Cross fit</h2>
+            <h3 style="text-align: center;">6 weeks</h3>
+            <img style="margin-left:50px; border-radius: 10px;" src="cross.jfif" width="300" height="400"  alt="yoga">
+            <h2 style="padding-left:50px;">Improve Flexibility</h2>
+            <h2 style="color:orangered; padding-left:50px;">Trainer:Thompson</h2>
+            
+            <h2 style="color:orangered; padding-left:50px;">Rupees:2500/Month</h2>
+            <button class="button5">Start Now</button>
+
+
+
+
+            <div class="card31">
+                <img src="heart white.jpg" width="50" height="50" alt="heart">
+            </div>
+            
+        </div>
+
+
+
+        <div class="card3">
+            <h2 style="text-align: center;">Nutrition for Beginners</h2>
+            <h3 style="text-align: center;">6 weeks</h3>
+            <img style="margin-left:50px; border-radius: 10px;" src="doc.jfif" width="300" height="400"  alt="yoga">
+            <h2 style="padding-left:50px;">Improve Flexibility</h2>
+            <h2 style="color:orangered; padding-left:50px;">Trainer:Thompson</h2>
+            
+            <h2 style="color:orangered; padding-left:50px;">Rupees:2500/Month</h2>
+            <button class="button5">Start Now</button>
+
+
+
+
+            <div class="card31">
+                <img src="heart white.jpg" width="50" height="50" alt="heart">
+            </div>
+            
+        </div>
+
+
+        <div class="card3">
+            <h2 style="text-align: center;">Cardio</h2>
+            <h3 style="text-align: center;">6 weeks</h3>
+            <img style="margin-left:50px; border-radius: 10px;" src="rdio.jfif" width="300" height="400"  alt="yoga">
+            <h2 style="padding-left:50px;">Improve Flexibility</h2>
+            <h2 style="color:orangered; padding-left:50px;">Trainer:Thompson</h2>
+            
+            <h2 style="color:orangered; padding-left:50px;">Rupees:2500/Month</h2>
+            <button class="button5">Start Now</button>
+
+
+
+
+            <div class="card31">
+                <img src="heart white.jpg" width="50" height="50" alt="heart">
+            </div>
+            
+        </div>
+
+    </div>
+
+
+    <h1 style="text-align: center;">Subscribtion</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Basic plan</h2>
+            <h3 style="color:grey;">$7/Mon</h3>
+            <button class="button12" type="submit">No Free Trail</button>
+            <ul type="none">
+                <li><img src="tick.png" width="20" height="20">Limited Access only</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">Group Challenges</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">All Resources</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">Nutrition Tracking</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">Trainer Support</li><br>
+                <div class="box12">
+                    <button class="button22" type="submit">Subscribe Now</button>
+                    <button class="button32" type="submit">View Detail</button>
+                </div>
+            </ul>
+
+        </div>
+
+
+        <div class="card">
+            <h2>Premium plan</h2>
+            <h3 style="color:grey;">$39/Mon</h3>
+            <button class="button42" type="submit">14 Days Free Trail</button>
+            <ul type="none">
+                <li><img src="tick.png" width="20" height="20">Access to advanced workouts</li><br>
+                <li><img src="tick.png" width="20" height="20">Group Challenges</li><br>
+                <li><img src="tick.png" width="20" height="20">All Resources</li><br>
+                <li><img src="tick.png" width="20" height="20">Nutrition Tracking</li><br>
+                <li><img src="tick.png" width="20" height="20">Trainer Support</li><br>
+                <div class="box12">
+                    <button class="button22" type="submit">Subscribe Now</button>
+                    <button class="button32" type="submit">View Detail</button>
+                </div>
+            </ul>
+
+        </div>
+
+
+
+        
+        <div class="card">
+            <h2>Standard plan</h2>
+            <h3 style="color:grey;">$19/Mon</h3>
+            <button class="button52" type="submit">14 Days Free Trail</button>
+            <ul type="none">
+                <li><img src="tick.png" width="20" height="20">Access to advanced workouts</li><br>
+                <li><img src="tick.png" width="20" height="20">Group Challenges</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">All Resources</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">Nutrition Tracking</li><br>
+                <li><img src="wrong.jpg" width="30" height="30">Trainer Support</li><br>
+                <div class="box12">
+                    <button class="button22" type="submit">Subscribe Now</button>
+                    <button class="button32" type="submit">View Detail</button>
+                </div>
+            </ul>
+
+        </div>
+
+
+        
+    </div>
+
+
+
+
+     <h1 style="text-align: center;">Our Trainers</h1>
+     <div class="container61">
+        <div class="card61">
+            
+                <img src="trainer1.avif" style="border-radius: 10px;" width="400" height="550" alt="trainer">
+                <h1 style="color:red">Emma Thompson</h1>
+                <h3><b>speciality:</b>Nutrition & Weight Loss</h3>
+                <h3><b>Certifications:</b>ACE Certified Specialist</h3>
+                <h3><b>Experience:</b>& Years In Nutrition + Training</h3>
+
+            </div>
+
+
+            <div class="card61">
+            
+                <img src="trainer2.webp" style="border-radius: 10px;" width="400" height="550" alt="trainer">
+                <h1 style="color:red">John Carter</h1>
+                <h3><b>speciality:</b>Yoga & Mindfulness</h3>
+                <h3><b>Certifications:</b>Yoga Alliance RYT-100</h3>
+                <h3><b>Experience:</b>6 Years In holistic wellness</h3>
+
+            </div>
+
+
+            <div class="card61">
+           
+                <img src="doc2.jpg" style="border-radius: 10px;" width="400" height="550" alt="trainer">
+                <h1 style="color:red">Sophiya Mart</h1>
+                <h3><b>speciality:</b>Nutrition & Weight Loss</h3>
+                <h3><b>Certifications:</b>ACE Certified Specialist</h3>
+                <h3><b>Experience:</b>6 Years In holistic wellness</h3>
+
+            </div>
+
+
+            <div class="card61">
+           
+                <img src="trainer3.jpg" style="border-radius: 10px;" width="400" height="550" alt="trainer">
+                <h1 style="color:red">David Thompson</h1>
+                <h3><b>speciality:</b>HIIT& Cross fit</h3>
+                <h3><b>Certifications:</b>Cross fit level 2 coach</h3>
+                <h3><b>Experience:</b>10 Years In functiona fitness</h3>
+
+            </div>
+             </div>
+
+
+
+<h1 style="text-align: center;">Frequently Asked Questions(FAQ)</h1>
+             <div class="container71">
+                <div class="card71">
+                    <h1>1.Do I need to be fit before joining?</h1>
+                    <p style="font-size:x-large; padding-left: 30px;">Not at all! Our programs are designed for all levels- from beginners to advanced athlets.<br>
+                    Trainers adjust workouts based on your ability.</p>
+                    <img class="image71" src="arrow down.png" alt="arrow">
+                </div>
+
+                <div class="card71">
+                    <h1>2.What types of classes do you offer?</h1>
+                    <p style="font-size:x-large; padding-left: 30px;">We offer a wide range:HIIT, Strength Training, Yoga, Pilates, Crossfit, Spin, Zumba, Boxing<br>
+                    and more</p>
+                    <img class="image71" src="arrow down.png" alt="arrow">
+                </div>
+
+                <div class="card71">
+                    <h1>3.Can i try a class before commiting?</h1>
+                    <p style="font-size:x-large; padding-left: 30px;">Yes! We offer free trial class so you can experience our workouts before signing up.</p>
+                    <img class="image71" src="arrow down.png" alt="arrow">
+                </div>
+
+                <div class="card71">
+                    <h1>4.What equipement do i need for online class?</h1>
+                    <p style="font-size:x-large; padding-left: 30px;">Most classes require just a mat and comfortable workout gear. Some strength classes may<br>
+                        recommend dumbbells or resistance bands.</p>
+                    <img class="image71" src="arrow down.png" alt="arrow">
+                </div>
+             </div>
+
+
+
+             <footer>
+                <div class="box81">
+ <div class="card81">
+            <img class="image1" src="fit logo.png" width="250" height="200" alt="logo">
+ </div>
+ <div class="card81">
+    <h2 style="font-size: 2rem;">About Us</h2>
+    <ul type="none">
+        <li>Who we Are</li>
+        <li>Our Mission</li>
+        <li>How It Works</li>
+        <li>Success</li>
+        <li>Courses</li>
+    </ul>
+ </div>
+ <div class="card81">
+     <h2 style="font-size: 2rem;">Quick Links</h2>
+    <ul type="none">
+        <li>Browse</li>
+        <li>Packages</li>
+        <li>Categories</li>
+        <li>Support</li>
+        <li>Blog</li>
+    </ul>
+ </div>
+ <div class="card81">
+     <h2 style="font-size: 2rem;">Feature</h2>
+    <ul type="none">
+        <li>HIIT</li>
+        <li>Strength Yoga</li>
+        <li>Cardio</li>
+        <li>Cycling</li>
+      
+    </ul>
+ </div>
+ <div class="card81">
+     <h2 style="font-size: 2rem;">Contact& Social</h2>
+    <ul type="none">
+        <li>123 Saik Street, Chennai, TN</li>
+        <li>+91-7867980-688</li>
+        <li>Fitness@Fitnesscenter.com</li>
+       
+      
+    </ul>
+
+ </div>
+
+ <div class="card81">
+    <img class="image1" src="dumbbells.jpg" width="250" height="200" alt="logo">
+ </div>
+</div>
+                
+
+<div class="box82">
+    <div class="card82">
+    <p style="text-align: center;">&copy;2025 Fitness center. All rights reserved.</p>
+    <h2 style="text-align: center;">Terms& Conditions | Privacy Policy</h2>
+    </div>
+    <div class="card82">
+        <h2 style="padding-left: 10px; text-shadow: 5px grey;">Follow Us On:</h2>
+        <a href="#" class="fa fa-facebook"></a>
+<a href="#" class="fa fa-twitter"></a>
+<a href="#" class="fa fa-google"></a>
+<a href="#" class="fa fa-youtube"></a>
+
+    </div>
+    </div>
+
+
+
+                    
+             </footer>
+
+
+    
+
+
+
+
+
+</body>
+</html>
